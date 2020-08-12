@@ -4,6 +4,7 @@ Once you have Ubuntu installed, in the start menu fire up *Ubuntu 20.04 LTS*.
 
 In the command prompt that starts your Ubuntu session:
 - `sudo apt update`
+- `sudo apt dist-upgrade`
 - `sudo apt install tmux zsh`
 
 Install **nodejs**
