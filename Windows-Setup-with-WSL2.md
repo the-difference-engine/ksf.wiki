@@ -1,0 +1,1 @@
+Follow the instructions here and install **Ubuntu 20.04 LTS** when you get to that step.
