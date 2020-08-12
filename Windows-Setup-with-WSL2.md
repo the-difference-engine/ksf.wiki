@@ -1,4 +1,4 @@
-Follow the instructions here and install **Ubuntu 20.04 LTS** when you get to that step.
+Follow the [instructions here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) and install **Ubuntu 20.04 LTS** when you get to that step.
 
 Once you have Ubuntu installed, in the start menu fire up *Ubuntu 20.04 LTS*.
 
