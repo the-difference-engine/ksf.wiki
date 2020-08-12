@@ -3,6 +3,7 @@ Follow the instructions here and install **Ubuntu 20.04 LTS** when you get to th
 Once you have Ubuntu installed, in the start menu fire up *Ubuntu 20.04 LTS*.
 
 In the command prompt that starts your Ubuntu session:
+- `sudo apt update`
 - `sudo apt install tmux zsh`
 
 
