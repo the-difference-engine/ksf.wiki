@@ -6,6 +6,10 @@ In the command prompt that starts your Ubuntu session:
 - `sudo apt update`
 - `sudo apt install tmux zsh`
 
+Install **nodejs**
+- `curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -`
+- `sudo apt-get install -y nodejs`
+
 
 When you get a chance spend some time learning the basics of [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
 
