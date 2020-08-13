@@ -11,6 +11,7 @@ Install **nodejs**
 - `curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -`
 - `sudo apt-get install -y nodejs`
 
+Test you have Node v12 installed. If you run `node -v`, you should get something like `v12.18.3`
 
 When you get a chance spend some time learning the basics of [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
 
