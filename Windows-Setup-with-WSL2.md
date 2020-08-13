@@ -42,6 +42,8 @@ Follow the instructions in the readme to set up postgres. Skip steps 1-3 and jum
 
 I personally use [VSCode](https://code.visualstudio.com/) but any IDE you're comfortable with should work.
 
+Because we are running our code in a virtual machine on WSL, you will need to [follow the instructions](https://code.visualstudio.com/docs/remote/wsl) to enable the Remote Development extension pack. Note this pack only works for VSCode, but your IDE should have something similar.
+
 ## Tips for happier developer experience
 
 When you get a chance spend some time learning the basics of [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
