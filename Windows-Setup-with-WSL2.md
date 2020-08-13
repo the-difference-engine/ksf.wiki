@@ -13,5 +13,12 @@ Install **nodejs**
 
 Test you have Node v12 installed. If you run `node -v`, you should get something like `v12.18.3`
 
+Set up the project and install dependencies
+
+```
+git clone https://github.com/the-difference-engine/ksf.git
+cd ksf
+```
+
 When you get a chance spend some time learning the basics of [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
 
