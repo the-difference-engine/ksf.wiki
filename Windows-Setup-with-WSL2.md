@@ -38,6 +38,10 @@ sudo apt install postgresql postgresql-contrib
 
 Follow the instructions in the readme to set up postgres. Skip steps 1-3 and jump to step 5.
 
+## Install an IDE
+
+I personally use [VSCode](https://code.visualstudio.com/) but any IDE you're comfortable with should work.
+
 ## Tips for happier developer experience
 
 When you get a chance spend some time learning the basics of [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
