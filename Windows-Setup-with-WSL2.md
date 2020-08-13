@@ -13,12 +13,7 @@ Install **nodejs**
 
 Test you have Node v12 installed. If you run `node -v`, you should get something like `v12.18.3`
 
-Set up the project and install dependencies
-
-```
-git clone https://github.com/the-difference-engine/ksf.git
-cd ksf
-```
+In the main [readme](https://github.com/the-difference-engine/ksf), follow the instructions from `Clone and go into the application` until you get to the Postgres section
 
 When you get a chance spend some time learning the basics of [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
 
