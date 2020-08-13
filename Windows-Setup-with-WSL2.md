@@ -1,19 +1,40 @@
+## Install WSL2 and Ubuntu 20.04 LTS
+
 Follow the [instructions here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) and install **Ubuntu 20.04 LTS** when you get to that step.
 
 Once you have Ubuntu installed, in the start menu fire up *Ubuntu 20.04 LTS*.
+
+## Install and update your Ubuntu
 
 In the command prompt that starts your Ubuntu session:
 - `sudo apt update`
 - `sudo apt dist-upgrade`
 - `sudo apt install tmux zsh`
 
-Install **nodejs**
-- `curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -`
-- `sudo apt-get install -y nodejs`
+
+## Install **nodejs**
+
+```
+curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
 
 Test you have Node v12 installed. If you run `node -v`, you should get something like `v12.18.3`
 
+## Clone the repo and test it works
+
 In the main [readme](https://github.com/the-difference-engine/ksf), follow the instructions from `Clone and go into the application` until you get to the Postgres section
 
-When you get a chance spend some time learning the basics of [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
+## Install Postgres
 
+```
+sudo apt install postgresql postgresql-contrib
+```
+
+⚠️ In the repo readme, when you see a command like `createdb` or `psql` you have to prepend `sudo -u postgres`
+
+Follow the instructions in the readme to set up postgres
+
+## Tips for happier developer experience
+
+When you get a chance spend some time learning the basics of [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
