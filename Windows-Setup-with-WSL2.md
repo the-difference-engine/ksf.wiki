@@ -31,7 +31,7 @@ In the main [readme](https://github.com/the-difference-engine/ksf), follow the i
 sudo apt install postgresql postgresql-contrib
 ```
 
-⚠️ In the repo readme, when you see a command like `createdb` or `psql` you have to prepend `sudo -u postgres`
+⚠️ In the repo readme, when you see a command like `createdb` or `psql` you have to prepend `sudo -u postgres`. This is because Ubuntu/Linux has a stronger separation of users. As a normal user, you shouldn't have access to system apps like Postgres. `sudo` allows you to impersonate the `postgres` user that has access to the postgress application.
 
 Follow the instructions in the readme to set up postgres
 
