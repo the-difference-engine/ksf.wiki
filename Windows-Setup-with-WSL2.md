@@ -19,7 +19,7 @@ curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
-Test you have Node v12 installed. If you run `node -v`, you should get something like `v12.18.3`
+Test you have Node v16 installed. If you run `node -v`, you should get something like `v16.x.x`
 
 ## Clone the repo and test it works
 
